@@ -1,0 +1,15 @@
+{
+  "name": "FrançaisPR",
+  "short_name": "FrançaisPR",
+  "description": "French from zero to NCLC 7, for Bangla and English speakers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12263F",
+  "theme_color": "#12263F",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
